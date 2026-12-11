@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sweatly: Home Workout</title>
+  <style>
+    :root {
+      --bg: #0D1015;
+      --surface: #151921;
+      --border: #262D3B;
+      --text: #FEFEFF;
+      --muted: #AFB4BB;
+      --accent: #4AE330;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F6F7F9;
+        --surface: #FFFFFF;
+        --border: #E2E6EE;
+        --text: #111827;
+        --muted: #5B6472;
+        --accent: #247C45;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 19px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    .notice {
+      background: rgba(74, 227, 48, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+   
+    <h1>Privacy Policy — Sweatly: Home Workout</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 11, 2026
+    </div>
+
+    <p>
+      This Privacy Policy explains how <strong>Sweatly: Home Workout</strong> ("Sweatly", "we", "our", or "the App")
+      handles information when you use our Android application. We built Sweatly with an on-device-first
+      architecture: no account registration is required, and your workout activity stays on your device.
+    </p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>
+      Sweatly does not require you to create an account and does not operate a backend server to collect your
+      personal workout records. All fitness logs and preferences are stored strictly on your device using Android
+      local storage (Room database and Preferences DataStore):
+    </p>
+    <ul>
+      <li><strong>Workout History &amp; Streaks:</strong> Completed routines, workout timestamps, session durations, exercise counts, and estimated calories burned.</li>
+      <li><strong>Training Preferences:</strong> Your chosen reference body weight and unit format (Imperial lbs / Metric kg) used locally to estimate calorie burn, default rest timer duration, theme mode, sound/voice/haptic settings, and rewarded-unlocked routine status.</li>
+      <li><strong>JSON Backup Files:</strong> If you choose to use <em>Export JSON Backup</em> or <em>Restore JSON Backup</em> in Settings, Sweatly writes or reads a local JSON file strictly to the location you pick through Android's system file picker. We never upload your backup files.</li>
+    </ul>
+
+    <h2>2. Advertising &amp; Third-Party Services (Google AdMob &amp; UMP)</h2>
+    <p>
+      Sweatly uses <strong>Google AdMob</strong> (Google Mobile Ads SDK) and the <strong>Google User Messaging Platform (UMP)</strong>
+      to display banner, interstitial, and optional rewarded video advertisements (for example, to unlock additional workout routines).
+    </p>
+    <p>
+      When ads are requested or displayed, Google and its advertising partners may automatically process certain
+      technical and device information in accordance with Google's privacy policies, including:
+    </p>
+    <ul>
+      <li>Advertising ID (such as the Google Android Advertising ID) and app/device identifiers.</li>
+      <li>Approximate location inferred from IP address.</li>
+      <li>Ad interaction events, crash/performance diagnostics, and fraud-prevention signals.</li>
+    </ul>
+    <p>
+      Where required by regional law (such as EEA, UK, Switzerland, or applicable U.S. state privacy laws), Sweatly
+      presents Google's UMP consent prompt before serving ads. You can review or update your ad consent preferences at
+      any time under <strong>Settings → Ad Privacy Choices</strong>, or reset/limit your Advertising ID in your Android
+      device settings (<strong>Settings → Google → Ads</strong>).
+    </p>
+    <p>
+      Learn more about how Google uses data from partner apps here:
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+        https://policies.google.com/technologies/partner-sites
+      </a>
+    </p>
+
+    <h2>3. App Permissions Used</h2>
+    <ul>
+      <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly to load advertisements, check regional ad consent status, and detect offline status when unlocking rewarded routines.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used strictly for local haptic interval timer cues during workouts.</li>
+    </ul>
+    <p>Sweatly does <strong>not</strong> request access to your location (GPS), camera, microphone, contacts, or external account profiles.</p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your workout logs, streaks, and preferences are stored only on your device, you remain in full control.
+      You can overwrite your local data via backup restore, clear the App's storage in Android System Settings, or
+      uninstall Sweatly at any time to permanently remove all local app data.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Sweatly is intended for a general audience and is not directed to children under the age of 13 (or the minimum
+      age required in your jurisdiction). We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>6. Health &amp; Fitness Disclaimer</h2>
+    <div class="notice">
+      Sweatly provides general no-equipment bodyweight exercise routines and interval timers for informational and
+      educational purposes only and is not a substitute for professional medical advice. Consult a healthcare
+      provider before beginning a new exercise program, and stop immediately if you feel pain, dizziness, or
+      shortness of breath.
+    </div>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time if app features or third-party SDK requirements change.
+      Any updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have questions or requests regarding this Privacy Policy, please contact us at:<br />
+      <strong>Email:</strong> jimajinjin@gmail.com
+    </p>
+  </main>
+</body>
+</html>
+
